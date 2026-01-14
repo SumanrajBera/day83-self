@@ -23,7 +23,7 @@ body {
     justify-content: center;
     align-items: center;
 
-    background-color: aquamarine;
+    background-color: rgb(29, 145, 106);
 
     h1 {
         font-size: clamp(1.5rem, 10vw, 8rem);

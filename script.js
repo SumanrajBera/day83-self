@@ -14,8 +14,7 @@ gsap.to(split1.chars, {
         start: "top top",
         end: "50%",
         scrub: true,
-        pin: true,
-        markers: true
+        pin: true
     }
 });
 
@@ -29,7 +28,6 @@ gsap.from(split2.chars, {
         start: "top top",
         end: "50%",
         scrub: true,
-        pin: true,
-        markers: true
+        pin: true
     }
 });
