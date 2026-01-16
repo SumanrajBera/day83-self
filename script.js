@@ -20,7 +20,7 @@ gsap.to(split1.chars, {
         end: "50%",
         scrub: true,
         pin: true,
-        markers: true
+        // markers: true
     }
 });
 
@@ -38,7 +38,7 @@ gsap.from(split3.words, {
         end: "70%",
         scrub: 2,
         pin: true,
-        markers: true
+        // markers: true
     }
 })
 
